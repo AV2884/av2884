@@ -1,23 +1,68 @@
-## Hi there 👋
+# Hey, There 👋
 
-<!--
-**AV2884/av2884** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Researcher | Quantitative Developer**
 
-Here are some ideas to get you started: -->
+📍 Integraate Innovations Private Limited
 
-- 🛜 Currently building agentic AI systems using LLM ensembles (GPT, Claude, Mistral) + Reinforcement Learning (RL)
-- 🧠 Experimenting with habit-based vector memory and Transformers for real-time stock prediction
-- 🔭 I'm currently focused on working with KZG Polynomial Commitment and Verification using the Power Of Tau.
-- 🌱 I'm learning C++ and Rust.
-- 🔨 I'm building neural networks from scratch with only numpy and python
-- 🍄 Reading "The Man Who Solved the Market"
-- 🛩️ I'm eager to collaborate on zero-knowledge proofs and explore using the CUDA framework to build ZKP proofs.
-- 🤔 I'm seeking assistance in building a simple R1CS and zkSnarks from scratch.
-- 🐸 I'm building telegram app with AI/ML for chat2earn
-- 🥷 I'm also working on a few stealth projects related to HF trades
-- 💬 Feel free to ask me about ZKPs and blockchain.
-- 📫 You can reach me at abhiveerhome@gmail.com
-- 😄 Pronouns: Abhi
-- ⚡ Fun fact: As an 12th grader, I struggle to explain the tech I work on to my mom.
-- 💡 [Articles](https://medium.com/@abhiveerhome)
-- 🏄‍♂️ [Linkedin](https://www.linkedin.com/in/abhiveerhome/)
+I'm spending my gap year researching machine intelligence,
+quantitative finance and autonomous systems.
+
+I'm fascinated by the possibility of using intelligence itself
+as the raw material for building more powerful intelligence.
+
+## 🧠 Research Interests
+
+- Intelligence portability and model merging
+- Recursive self-improvement
+- Intelligence validation and AI security
+- Sovereign and resource-efficient AI
+
+## 🔬 Projects
+
+### FRIDAY — 14B Experimental Language Model
+
+Built a 14-billion-parameter language model by merging multiple
+open-weight LLMs. Currently exploring multi-generational model
+fusion, capability preservation and intelligence composition.
+
+### GPT from Scratch
+
+Built a GPT model using Python and NumPy to understand
+transformers, attention mechanisms and neural network optimisation.
+
+## 🥷 Stealth Projects
+
+**MAYA — AI-Powered Cyber Deception**
+
+Exploring synthetic intelligence, contextually consistent decoys
+and defensive AI for offline environments.
+
+**AI Quant Desks**
+
+Developing proprietary algorithmic trading systems driven by
+market microstructure, statistical analysis and AI-assisted
+strategy discovery.
+
+## 🛠️ Technical Interests
+
+Python · NumPy · Transformers · Machine Learning · Reinforcement
+Learning · Quantitative Finance · Distributed Computing
+
+## 💭 Questions I'm Exploring
+
+- Can intelligence compound across generations of models?
+- Can we mathematically validate decisions made by AI?
+- What becomes scarce when intelligence becomes abundant?
+
+## 🌐 Connect
+
+[LinkedIn](https://www.linkedin.com/in/abhiveerhome/) ·
+[Medium](https://medium.com/@abhiveerhome)
+
+✈️ Aviation enthusiast when I'm away from the keyboard.
+
+---
+
+> What happens when we raise intelligence to the power of intelligence?
+
+### LLM ^ LLM
